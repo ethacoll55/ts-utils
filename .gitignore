@@ -1,0 +1,6 @@
+# ethacoll55/ts-utils
+tmp/
+build/
+.env.*.local
+node_modules/
+dist/
